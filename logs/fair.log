@@ -1,0 +1,7 @@
+'FairBranch.witness_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairBranch.fair_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairBranch.fair_comparator_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairBranch.projector_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairBranch.interpret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairBranch.toffoli_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FairBranch.comparator_path' depends on axioms: [propext, Classical.choice, Quot.sound]

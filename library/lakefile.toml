@@ -1,0 +1,9 @@
+name = "Paper2Bounds"
+version = "0.1.0"
+defaultTargets = ["Paper2Bounds", "FairBranch"]
+
+[[lean_lib]]
+name = "Paper2Bounds"
+
+[[lean_lib]]
+name = "FairBranch"

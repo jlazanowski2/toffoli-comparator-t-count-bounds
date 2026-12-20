@@ -1,0 +1,3 @@
+n=64, d=62. Single denominator 124. Linear bound 137.
+Eligible schedules at s=138, both parities: 5925821906260232192
+Direct counting excludes all budgets below 139. Attainability is open here.

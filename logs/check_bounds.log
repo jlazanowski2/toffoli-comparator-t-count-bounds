@@ -1,0 +1,12 @@
+Comparator 2 selected Pauli labels 240
+Comparator 3 selected Pauli labels 1984
+Comparator 4 selected Pauli labels 16128
+Toffoli 8 measurement-free lower bound 15
+Toffoli 16 measurement-free lower bound 33
+Toffoli 32 measurement-free lower bound 68
+Toffoli 64 measurement-free lower bound 139
+Comparator 8 measurement-free lower bound 19
+Comparator 16 measurement-free lower bound 37
+Comparator 32 measurement-free lower bound 73
+Comparator 64 measurement-free lower bound 144
+64-qubit fair path lower bound 139. All finite checks passed.

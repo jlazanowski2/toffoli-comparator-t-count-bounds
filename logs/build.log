@@ -1,0 +1,23 @@
+✔ [2/33] Built Paper2Bounds.DyadicZ8 (25s)
+✔ [4/33] Built Paper2Bounds.Counting (25s)
+✔ [6/33] Built Paper2Bounds.Symplectic (2.2s)
+✔ [8/33] Built Paper2Bounds.PauliAlgebra (3.3s)
+✔ [10/33] Built Paper2Bounds.ScheduleTree (2.4s)
+✔ [12/33] Built Paper2Bounds.StabilizerAncilla (1.8s)
+✔ [14/33] Built Paper2Bounds.ToffoliSpectrum (2.7s)
+✔ [16/33] Built Paper2Bounds.MainTheorems (1.3s)
+✔ [18/33] Built Paper2Bounds.ComparatorBounds (11s)
+✔ [20/33] Built Paper2Bounds.WorkspaceWitness (29s)
+✔ [22/33] Built Paper2Bounds.ComparatorCheck (29s)
+✔ [24/33] Built Paper2Bounds.ArbitraryWorkspaceBounds (2.8s)
+✔ [26/33] Built Paper2Bounds.ArbitraryComparatorCheck (28s)
+✔ [28/33] Built Paper2Bounds (1.2s)
+ℹ [31/33] Built FairBranch (2.1s)
+info: FairBranch.lean:290:0: 'FairBranch.witness_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FairBranch.lean:291:0: 'FairBranch.fair_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FairBranch.lean:292:0: 'FairBranch.fair_comparator_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FairBranch.lean:528:0: 'FairBranch.projector_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FairBranch.lean:529:0: 'FairBranch.interpret' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FairBranch.lean:530:0: 'FairBranch.toffoli_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FairBranch.lean:531:0: 'FairBranch.comparator_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (33 jobs).

@@ -1,0 +1,6 @@
+T^1  required 2, rational 1, generalized 3
+T^2  required 4, rational 5, generalized 9
+T^3  required 8, rational 13, generalized 27
+T^4  required 16, rational 41, generalized 81
+PASS 64 seeded circuit outputs, 110 fair projected outputs, 2275 nonzero Pauli coefficients tested across these outputs.
+Negative control: 2-sqrt(2) is short in the physical embedding but excluded by its conjugate.
