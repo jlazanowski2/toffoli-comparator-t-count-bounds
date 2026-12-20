@@ -66,6 +66,7 @@ The checks independently compute the finite tables, small comparator spectra, ex
 The manuscripts, documentation and numerical results are available under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The [MIT license](LICENSE) covers the Lean and Python code.
 
 If you use these results, please cite the preprint. A link to your paper, implementation or related work in a GitHub issue would help me follow how the results are used.
+https://doi.org/10.5281/zenodo.25433437
 
 ## References
 
